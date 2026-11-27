@@ -7,25 +7,6 @@ El método busca descartar estas lecturas erráticas sin alterar el comportamien
 Para evaluar el método propuesto, se utilizaron datos reales de las estaciones Mirae Chile3 y Chile7 y de un equipo Geotrace SGD-066136. Se desarrolló el script [`filtrar_v02.py`](filtrar_v02.py), que permite aplicar los criterios de filtrado y comparar los resultados obtenidos con los datos originales.
 
 Este documento está dirigido al equipo encargado de implementar el método en el procesamiento de los datos recibidos en tiempo real a través de la API. Su alcance se centra en explicar los criterios de filtrado, su funcionamiento y los resultados obtenidos, sin abordar los mecanismos de acceso a los datos.
-
-### Estructura del repositorio
-
-```text
-data-filters-korea-project/
-├── README.md
-├── filtrar_v02.py
-├── requirements.txt
-├── data/
-│   ├── source/          # Archivos fuente y respaldos comprimidos
-│   ├── evaluation/      # Cuatro CSV de la evaluación principal
-│   └── additional/      # Ocho CSV de pruebas adicionales
-├── results/
-│   ├── evaluation/      # CSV filtrados y gráficos de la sección 3
-│   └── additional/      # CSV filtrados y gráficos de pruebas adicionales
-├── docs/                # Informe de calibración de sensores
-└── photos/              # Fotografías originales e índice fotográfico
-```
-
 - [Datos fuente y respaldos](data/source/README.md): archivos comprimidos conservados sin modificaciones.
 - [Datos de evaluación](data/evaluation/) y [resultados de evaluación](results/evaluation/): series de Mirae y Geotrace descritas en la sección 3.
 - [Datos adicionales](data/additional/) y [resultados adicionales](results/additional/): pruebas anteriormente ubicadas en `temporary-files`, incluyendo CR1000X (TEROS10 y TEROS11), KNCO, Mirae y Geotrace. Se mantienen separadas de la evaluación principal; no se presentan como nuevas pruebas validadas en este documento.
